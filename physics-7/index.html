@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf6e9">
+  <title>Плотность и движение · Физика, 7 класс</title>
+  <meta name="description" content="Тренировочный вариант по физике. Девять задач на плотность и движение с проверкой ответов, подсказками и пошаговыми решениями.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="atom" viewBox="0 0 48 48">
+      <g stroke="currentColor" stroke-width="1.9" fill="none">
+        <ellipse cx="24" cy="24" rx="22" ry="8" transform="rotate(-12 24 24)"/>
+        <ellipse cx="24" cy="24" rx="22" ry="8" transform="rotate(48 24 24)"/>
+        <ellipse cx="24" cy="24" rx="22" ry="8" transform="rotate(108 24 24)"/>
+      </g>
+      <g fill="currentColor"><circle cx="24" cy="24" r="3.9"/><circle cx="10" cy="30.8" r="2.7"/><circle cx="34.5" cy="8.5" r="2.5"/></g>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 30 20">
+      <path d="M2 10H27M19 2l8 8-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </symbol>
+    <symbol id="star" viewBox="0 0 50 50">
+      <path fill="currentColor" d="M25 0Q26 24 50 25Q26 26 25 50Q24 26 0 25Q24 24 25 0"/>
+    </symbol>
+  </defs>
+</svg>
+<header id="top">
+ <div class="wrap">
+  <a class="brand" href="#top"><svg><use href="#atom"/></svg>Физика<span>7 класс</span></a>
+  <nav aria-label="Разделы">
+   <a href="#practice">Задания</a><button data-open="rules">Правила</button><button data-open="table">Таблица плотностей</button>
+  </nav>
+  <button id="progress" data-open="results"><i></i><span>Решено <b id="score">0 из 9</b></span></button>
+ </div>
+</header>
+<main>
+ <section class="hero">
+  <div class="wrap">
+   <div class="poster">
+    <div class="ticket">
+     <div class="eyebrow">Тренировочный вариант</div>
+     <h1>Плотность<br>и движение</h1>
+     <p>9 задач с подсказками и пошаговым разбором</p>
+     <button class="primary" id="start"><span>Начать тренировку</span> <svg><use href="#arrow"/></svg></button>
+    </div>
+    <div class="pin" aria-hidden="true"><i></i></div>
+   </div>
+   <div class="art" aria-hidden="true">
+    <div class="memo"><div>ρ = <span class="fraction"><span>m</span><span>V</span></span></div><div>v = <span class="fraction"><span>s</span><span>t</span></span></div></div>
+    <img src="instruments.webp" alt="" fetchpriority="high" width="1536" height="1024">
+    <svg class="stars" viewBox="0 0 90 90"><use href="#star" x="0" y="25" width="53" height="53"/><use href="#star" x="51" y="4" width="33" height="33"/><use href="#star" x="58" y="59" width="19" height="19"/></svg>
+    <svg class="swirl" viewBox="0 0 141 112" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"><path d="M132 5C137 64 60 91 66 52C75 7 136 104 6 94M21 77 5 94 23 106"/></svg>
+   </div>
+  </div>
+  <svg class="tear" preserveAspectRatio="none" viewBox="0 0 1440 60" aria-hidden="true"></svg>
+ </section>
+ <section class="workspace wrap" id="practice" aria-label="Тренировка">
+  <aside>
+   <h2>Задания<svg viewBox="0 0 43 36" aria-hidden="true"><path d="M4 23 10 3M14 25 30 10M19 33 40 29" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></h2>
+   <div id="list"></div>
+  </aside>
+  <div>
+   <article id="sheet" tabindex="-1" aria-label="Текущая задача">
+    <div class="rings" aria-hidden="true"></div>
+    <div class="clip" aria-hidden="true"><i></i></div>
+    <div id="task"></div>
+   </article>
+   <div class="resources"><button data-open="rules">Правила и формулы</button><button data-open="table">Таблица плотностей</button></div>
+  </div>
+ </section>
+</main>
+<footer class="wrap"><span id="storage">Прогресс сохраняется в этом браузере</span><button data-open="results">Мои результаты →</button></footer>
+<dialog id="modal" aria-labelledby="dialogTitle">
+ <div class="modalHead"><h2 id="dialogTitle"></h2><button id="close" aria-label="Закрыть">×</button></div>
+ <div id="panel"></div>
+</dialog>
+<noscript>Для проверки ответов и просмотра решений включите JavaScript в браузере.</noscript>
+<script src="tasks.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
